@@ -106,4 +106,4 @@ $adminForm->setAtributoInput("callback","value", $callback);
 $adminForm->setAtributoInput("borrador","value", $borrador);
 
 
-$MyMetatag->setCode("<script  src='/public/plugins/tinymce/tinymce.min.js'></script>");
+$MyMetatag->setCode("<script  src='/plugins/tinymce/tinymce.min.js'></script>");

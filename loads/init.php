@@ -9,6 +9,6 @@ if (function_exists('bind_textdomain_codeset'))
 }
 
 
-$MyMetatag->setCss("/modulos/blog/web/css/blog.css");
-$MyMetatag->setJs("/modulos/blog/web/js/blog.js");
+$MyMetatag->setCss("/static/".getCoreConfig('base/debug/cacheversion')."/blog/web/css/blog.css");
+$MyMetatag->setJs("/static/".getCoreConfig('base/debug/cacheversion')."/blog/web/js/blog.js");
 ?>

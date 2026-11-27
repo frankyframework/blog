@@ -110,8 +110,8 @@ if($total > 0)
         $MyMetatag->setTitulo($registro["meta_titulo"]);
         $MyMetatag->setDescripcion($registro["meta_descripcion"]);
         $MyMetatag->setKeywords($registro["keywords"]);
-        $MyMetatag->setJs("/public/plugins/calificacion/rating.js");
-        $MyMetatag->setCss("/public/plugins/calificacion/rating.css");
+        $MyMetatag->setJs("/plugins/calificacion/rating.js");
+        $MyMetatag->setCSS("/plugins/calificacion/rating.css");
         $MyMetatag->setImage($MyRequest->link($blog_detalle["imagen_portada"],false,true));
         $schema->setAuthor(json_decode($personSchema->get(false),true));
 
@@ -156,6 +156,6 @@ else{
     $MyRequest->redirect($MyRequest->url(BLOG_CATEGORIA,array("categoria" => $amigable_categoria_context)),"301");
 }
 
-$MyMetatag->setJs("/public/plugins/codesample/prism.js");
-$MyMetatag->setCss('/public/plugins/codesample/prism.css');
+$MyMetatag->setJs("/plugins/codesample/prism.js");
+$MyMetatag->setCSS("/plugins/codesample/prism.css');
 ?>
