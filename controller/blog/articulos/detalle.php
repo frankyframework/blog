@@ -157,5 +157,5 @@ else{
 }
 
 $MyMetatag->setJs("/plugins/codesample/prism.js");
-$MyMetatag->setCSS("/plugins/codesample/prism.css');
+$MyMetatag->setCSS("/plugins/codesample/prism.css");
 ?>
